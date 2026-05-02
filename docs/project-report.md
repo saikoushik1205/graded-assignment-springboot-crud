@@ -76,4 +76,4 @@ A startup data loader inserts 10 authors and 10 books so the application is imme
 
 ## 8. GitHub URL
 
-Add the repository URL here before submission.
+https://github.com/saikoushik1205/graded-assignment-springboot-crud
